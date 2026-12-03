@@ -1,0 +1,17 @@
+# Kind of every gate stage: a writer changes the tree, a reader only checks.
+# Checked by HQ's `just repos-conformance` (check `stage-kinds`; HQ's scripts/quality/stage_kinds.py).
+# Writers run once on the merged tree, in this order; readers run in parallel after them.
+writer:
+  - trailing-whitespace
+  - end-of-file-fixer
+  - prettier
+reader:
+  - check-merge-conflict
+  - check-yaml
+  - check-toml
+  - check-json
+  - check-added-large-files
+  - pre-commit-update
+  - gitleaks
+  - markdownlint
+  - needs-fresh

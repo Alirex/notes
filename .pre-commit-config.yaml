@@ -32,7 +32,7 @@ repos:
       - id: pre-commit-update
 
   - repo: https://github.com/JoC0de/pre-commit-prettier
-    rev: v3.9.10
+    rev: v3.10.2
     hooks:
       - id: prettier
         files: \.(json|ya?ml|md)$
@@ -53,7 +53,7 @@ repos:
 
   - repo: https://github.com/igorshubovych/markdownlint-cli
     # Markdown structure (rules in .markdownlint.yaml); needs Node.js on PATH.
-    rev: v0.50.0
+    rev: v0.50.1
     hooks:
       - id: markdownlint
         # CLAUDE.md is a single `@AGENTS.md` import line for Claude Code, not a document (MD041 wants a heading).
@@ -64,7 +64,8 @@ repos:
       - id: needs-fresh
         # needs.yaml lints, matches the ci workflows (none here), and the README table is current.
         name: needs.yaml is current
-        entry: bash -c 'scripts/needs.py lint && scripts/needs.py ci && scripts/needs.py render --check'
+        entry: bash -c 'scripts/needs.py lint && scripts/needs.py ci &&
+          scripts/needs.py render --check'
         language: system
         files: ^(needs\.yaml|README\.md|\.github/workflows/.*|scripts/needs\.py)$
         pass_filenames: false
