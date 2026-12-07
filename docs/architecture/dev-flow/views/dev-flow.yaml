@@ -1,0 +1,6 @@
+id: dev-flow
+title: "notes dev flow: hooks and CI"
+include: ["kind = component"]
+style: flow
+direction: LR
+legend: true
