@@ -1,0 +1,6 @@
+id: t2
+kind: component
+name: "T2 land gate"
+tags: [tier]
+lane: Land
+description: "prek run --all-files on the branch merged with origin/main; CI job gate runs the same on every push."

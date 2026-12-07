@@ -1,0 +1,9 @@
+# Alirex/notes's path of a change as an Atlas model (HQ practices/dev-flow.md). Hand-written until the
+# generator of B-261206-dev-flow-atlas-diagram-dast-changelog exists.
+format: atlas/0
+workspace: dev-flow
+title: "notes dev flow: hooks and CI"
+sources:
+  - { repo: Alirex/notes, path: ., model: docs/architecture/dev-flow/ }
+imports: []
+exports: []
