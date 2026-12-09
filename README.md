@@ -55,7 +55,8 @@ If needed, run them manually.
 prek run --all-files
 ```
 
-Useful after changing the hooks. Or just to check if everything is fine. CI runs the same hooks (job `gate`).
+Useful after changing the hooks. Or just to check if everything is fine. CI runs the same hooks (job `gate`), and a
+nightly workflow runs them again once a day, with a secret scan of the whole git history.
 
 ## Needs
 
