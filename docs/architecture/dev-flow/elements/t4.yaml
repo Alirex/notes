@@ -1,6 +1,6 @@
 id: t4
 kind: component
-name: "T4 dependency bots"
+name: "T4 nightly"
 tags: [tier, final]
 lane: Nightly
-description: "Dependabot version updates of the pinned Actions and tools. No scheduled gate. Findings come back as new tasks."
+description: "nightly.yml runs the hooks and a whole-history secret scan on main once a day; Dependabot updates the pinned Actions and tools. Findings come back as new tasks."
