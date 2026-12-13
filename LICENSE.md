@@ -3,7 +3,6 @@
 - **Notes and other texts** (`notes/`, `saved/`, the Markdown files): Creative Commons Attribution 4.0 International
   (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/legalcode>. Credit: "Alirex, <https://github.com/Alirex/notes>".
 - **Code and configuration** (`scripts/`, `.github/`, hook and tool configs): the MIT License below.
-- `scripts/needs.py` is vendored from [evocaslab/hq](https://github.com/evocaslab/hq) and keeps its own terms.
 - The licenses grant no right to the author's name as a personal identity.
 
 ## MIT License
