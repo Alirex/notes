@@ -44,7 +44,7 @@ General practices live in HQ: [evocaslab/hq `practices/`](https://github.com/evo
 This repo follows [HQ dev-flow](https://github.com/evocaslab/hq/blob/main/practices/dev-flow.md). What runs at each step today is the Atlas model
 `docs/architecture/dev-flow/`; update it in the commit that changes a step.
 
-- T0 commit: the prek commit hooks. T1 push: `prek run --all-files`, advisory. T2 landing: a pull request with the
+- T0 commit: the `prek` commit hooks. T1 push: `prek run --all-files`, advisory. T2 landing: a pull request with the
   required check `gate`. T3 after merge: `ci.yml` on `main`. T4 nightly: `nightly.yml` (the hooks again and a
   whole-history secret scan). A red T3 or T4 blocks a deploy and a release tag, never a landing.
 - A refusal at commit or landing is fixed at its cause on the branch, then run again. Never `--no-verify` or `SKIP=`,
@@ -52,3 +52,6 @@ This repo follows [HQ dev-flow](https://github.com/evocaslab/hq/blob/main/practi
 - WIP is committed and pushed to the work branch too. An unlanded or WIP branch merges `origin/main` first, then
   continues, and lands only by the dev flow.
 - Conformance: dev-flow
+
+- Changelog: a user-visible change names itself with a `changelog:` line in its commit message
+  (`changelog: none` for an internal change).
