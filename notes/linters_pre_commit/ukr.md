@@ -131,7 +131,10 @@ Pre-commit — один із варіантів, як можна це орган
 
 ```shell
 if ! command -v prek &> /dev/null; then
-    curl --proto '=https' --tlsv1.2 -LsSf https://github.com/j178/prek/releases/download/v0.2.19/prek-installer.sh | sh &&\
+    installer="$(mktemp)" &&\
+    curl --proto '=https' --tlsv1.2 -LsSf -o "$installer" https://github.com/j178/prek/releases/download/v0.2.19/prek-installer.sh &&\
+    sh "$installer" &&\
+    rm -f "$installer" &&\
     prek self update
 else
     prek self update
