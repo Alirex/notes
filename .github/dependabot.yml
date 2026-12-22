@@ -1,7 +1,21 @@
-# Keeps the SHA-pinned actions in .github/workflows up to date.
+# Keeps the SHA-pinned actions in .github/workflows and the hook revisions up to date.
 version: 2
 updates:
   - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: [minor, patch]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+  - package-ecosystem: pre-commit
     directory: /
     schedule:
       interval: monthly
