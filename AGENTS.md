@@ -25,6 +25,7 @@ public). This file is this repo's binding version; it wins where the two differ.
   denies them and every denial costs a turn. For a change in many files, Write a script and run it. Reasons:
   HQ `practices/agent-instructions.md`.
 - Conformance: edit-rule-present
+- Versioning: none (notes only; nothing is released).
 - A new note gets a row in the README index (`notes/<slug>/<lang>.md`, `ukr` or `eng`).
 - Commits are Conventional Commits (`docs:` for notes, `chore:` for tooling), lowercase subject.
 - HQ practices are read from HQ (paths above), not copied into this repo.
