@@ -13,7 +13,7 @@ public). This file is this repo's binding version; it wins where the two differ.
 - To find HQ practices or backlog items, call the `hq` MCP tools first (`practices_for`, `practices_get`,
   `practices_search`, `backlog_list`, `backlog_get`; load them with ToolSearch `hq`); fall back to the HQ checkout's
   files and `just` when the server is not connected. Reasoning: HQ `practices/agent-instructions.md`.
-- Never edit on `main`: `git fetch origin && git worktree add -b <type>/<short> .worktrees/<short> origin/main`
+- Never edit on `main`: `git fetch origin && git worktree add -b <type>/<short> .claude/worktrees/<short> origin/main`
   (`docs/`, `chore/`, `fix/`). Push every commit right away; land when the hooks pass: merge `origin/main` into the
   branch, merge into `main` in the primary checkout, push, remove the worktree. Read-only questions need no branch.
   Details: HQ `practices/git-worktrees-and-autoland.md`.
